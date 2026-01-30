@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Portfolio|Takuro Mochizuki</title>
+  <!-- icon -->
+  <link rel="apple-touch-icon" href="img/icon_mochizuki_icon.png">
+  <link rel="icon" sizes="192x192" href="img/icon_mochizuki_icon.png">
+  <!-- google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;300;400;500;700;900&display=swap"
+    rel="stylesheet">
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Italiana&display=swap" rel="stylesheet"> -->
+
+  <!-- La Gagliane -->
+  <link href="http://fonts.cdnfonts.com/css/la-gagliane" rel="stylesheet">
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
+    integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+  <!-- layout -->
+  <link rel="stylesheet" href="css/style.css">
+  <!--Yaku Han JP CSS-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/yakuhanjp@3.3.1/dist/css/yakuhanjp.min.css">
+  <!-- drawer.css -->
+  <link rel="stylesheet" href="css/drawer.css">
+  <style>
+    .drawer-nav,
+    .drawer-navbar-header,
+    .drawer-navbar--fixed {
+      background-color: #000 !important;
+    }
+    .drawer-dropdown-menu-item,
+    .drawer-navbar--fixed {
+      color: #00555a;
+    }
+    .drawer-brand img{
+      width: 25%;
+    }
+  </style>
+  <!-- PhotoSwipe css-->
+  <link rel="stylesheet" href="css/photoswipe.css">
+
+  <!-- mb.YTplayer css -->
+  <link rel="stylesheet" href="css/jquery.mb.YTPlayer.min.css">
+
+  <!-- inview css -->
+  <link rel="stylesheet" href="css/inview.css">
+
+  <!-- jQuery -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/iScroll/5.2.0/iscroll.min.js"></script>
+
+<!-- Cursor -->
+<script>
+  $(function(){
+var cursor=$("#cursor");
+var stalker=$("#stalker");
+$(document).on("mousemove",function(e){
+  var x=e.clientX;
+  var y=e.clientY;
+  cursor.css({
+    "opacity":"0.8",
+    "top":y+"px",
+    "left":x+"px"
+  });  
+  setTimeout(function(){
+    stalker.css({
+      "opacity":"0.4",
+      "top":y+"px",
+      "left":x+"px"
+    });
+  },180);
+});
+//aタグホバー
+$("a").on({
+  "mouseenter": function() {
+    //activeクラス付与
+    cursor.addClass("active");
+    stalker.addClass("active");
+  },
+  "mouseleave": function() {
+    cursor.removeClass("active");
+    stalker.removeClass("active");
+    
+  }
+});
+});
+</script>
+
+
+  <!-- Smooth Scroll -->
+  <script src="js/SmoothScroll.js"></script>
+
+  <!-- drawer.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/drawer/3.2.2/js/drawer.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $('.drawer').drawer({
+        class: {
+          nav: 'drawer-nav',
+            toggle: 'drawer-toggle',
+            overlay: 'drawer-overlay',
+            open: 'drawer-open',
+            close: 'drawer-close',
+            dropdown: 'drawer-dropdown'
+        },
+        iscroll: {
+          // Configuring the iScroll
+          // https://github.com/cubiq/iscroll#configuring-the-iscroll
+          mouseWheel: true,
+          preventDefault: false
+        },
+        showOverlay: true
+      });
+    });
+  </script>
+
+  
+  <!-- PhotoSwipe js -->
+  <script src="js/photoswipe.js"></script>
+  <script>
+    $(function () {
+      $("a.swipe").photoSwipe();
+    });
+  </script>
+  <!-- mb.YTplayer js-->
+  <script src="js/jquery.mb.YTPlayer.js"></script>
+  <script>
+    $(function () {
+      $(".video").YTPlayer();
+    })
+  </script>
+  <!-- inview plugin js -->
+  <script src="js/jquery.inview.js"></script>
+
+  <!-- inview set js -->
+  <script src="js/jquery.inview_set.js"></script>
+
+  <!-- smooth scroll -->
+  <script>
+$(function(){
+  $('a[href^="#"]').click(function(){
+    var speed = 800;
+    var href = $(this).attr("href");
+    var target = $(href == "#" || href == "" ? "html" : href);
+    var position = target.offset().top;
+    $("body,html").animate({scrollTop:position},speed,"swing");
+    return false;
+  });
+});
+  </script>
+</head>
+<div id="wrapper">
+<body class="drawer drawer--right drawer--navbarTopGutter">
+  <header class="drawer-navbar drawer-navbar--fixed" role="banner">
+    <div id="cursor"></div>
+    <div id="stalker"></div>
+    <div class="drawer-container">
+      <div class="drawer-navbar-header">
+        <a class="drawer-brand" href="#">
+          <img src="img/icon_mochizuki.png" alt="">
+        </a>
+        <button type="button" class="drawer-toggle drawer-hamburger">
+          <span class="sr-only">toggle navigation</span>
+          <span class="drawer-hamburger-icon"></span>
+        </button>
+      </div>
+      <nav class="drawer-nav" role="navigation">
+        <ul class="drawer-menu drawer-menu--right"
+          style="transition-timing-function: cubic-bezier(0.1, 0.57, 0.1, 1); transition-duration: 0ms; transform: translate(0px, 0px) translateZ(0px);">
+          <li><a class="drawer-menu-item" href="#">HOME</a></li>
+          <li><a class="drawer-menu-item" href="#about">ABOUT</a></li>
+          <li><a class="drawer-menu-item" href="#works">WORKS</a></li>
+          <li><a class="drawer-menu-item" href="#skill">SKILL</a></li>
+          <li><a class="drawer-menu-item" href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main role="main">
+    <div class="top-text">
+      <h1>5Portfolio5<br><span>Takuro Mochizuki4</span></h1>
+    </div><!-- end.top-text -->
+    <section class="section col-0 anchor" id="first">
+      <div class="dummy-column-right"></div>
+      <div class="first-box">
+        <h2>First</h2>
+        <p>こんにちは、望月と申します。<br>お越しいただきありがとうございます。<br>私のこれまでの作品を掲載しております。<br>ぜひご覧いただければ幸いです。</p>
+      </div>
+      <div class="dummy-column-left-one"></div>
+    </section><!-- end .section col-0 -->
+    <section class="section col-1 anchor" id="about">
+      <div class="title-flexbox">
+        <h2>ABOUT</h2>
+        <div class="dummy-column-left-two"></div>
+      </div><!-- end .title-flexbox -->
+      <div class="about-box">
+        <figure class="about-img">
+          <img src="img/profile.jpg" alt="Mochizuki">
+        </figure>
+        <table class="about-table">
+          <tbody>
+            <tr>
+              <th>Name</th>
+              <td>望月　拓郎</td>
+            </tr>
+            <tr>
+              <th>Birth</th>
+              <td>24.08.1997</td>
+            </tr>
+            <tr>
+              <th>Place</th>
+              <td>東京都</td>
+            </tr>
+            <tr>
+              <th>Career</th>
+              <td>
+                なし。
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <!-- <div class="dummy-left"></div> -->
+      </div><!-- end .about-flex -->
+
+    </section><!-- end .section col-1 -->
+    <section class="section col-2 anchor" id="works">
+      <div class="title-flexbox">
+        <h2>WORKS</h2>
+        <div class="dummy-column-left-two"></div>
+      </div>
+      <div class="works-box" >
+        <div class="dummy-column-right"></div>
+        <div class="works-grid">
+          <a href="img/misolabo_shopcard.jpg" class="swipe up" rel="group1" title="架空のショップカード MISO LABO" >
+            <img src="img/misolabo_shopcard.jpg" alt="">
+          </a>
+          <a href="img/original_character.jpg" class="swipe up" rel="group1" title="オリジナルキャラクター">
+            <img src="img/original_character.jpg" alt="">
+          </a>
+          <a href="img/sns_banner02.jpg" class="swipe up" rel="group1" title="SNSバナー広告"><img src="img/sns_banner.jpg" alt="">
+          </a>
+          <a href="img/loveron_poster.jpg" class="swipe up" rel="group1" title="架空のコスメショップ『Loveron Cosme』リニューアルオープン告知"><img src="img/loveron_poster.jpg" alt="">
+          </a>
+          <a href="img/okutama02.jpg" class="swipe up" rel="group1" title="奥多摩駅中広告"><img src="img/okutama01.jpg" alt="">
+          </a>
+          <a href="img/joye_flyer02.jpg" class="swipe up" rel="group1" title="『joye』"><img src="img/joye_flyer01.jpg" alt="">
+          </a>
+          <a href="img/package_mockup01.jpg" class="swipe up" rel="group1" title="『joye』パッケージデザイン 01"><img src="img/package_mockup01.jpg" alt="">
+          </a>
+          <a href="img/package_mockup02.jpg" class="swipe up" rel="group1" title="『joye』パッケージデザイン 02"><img src="img/package_mockup02.jpg" alt="">
+          </a>
+          <a href="img/24_mochizuki_ui-min.jpg" class="swipe up" rel="group1" title="『joye』UIデザイン"><img src="img/ui_design01.jpg" alt="">
+          </a>
+          <a href="img/coming-soon.jpg" class="swipe up" rel="group1" title="Coming Soon"><img src="img/coming-soon.jpg" alt="">
+          </a>
+          <a href="img/coming-soon.jpg" class="swipe up" rel="group1" title="Coming Soon"><img src="img/coming-soon.jpg" alt="">
+          </a>
+          <a href="img/coming-soon.jpg" class="swipe up" rel="group1" title="Coming Soon"><img src="img/coming-soon.jpg"
+              alt=""></a>
+        </div><!-- end .works-grid -->
+        <div class="dummy-column-left-one"></div>
+      </div><!-- end .works-box -->
+    </section><!-- end .section col-2 -->
+    <section class="section col-3 anchor" id="skill">
+
+      <div class="title-flexbox">
+        <h2>SKILL</h2>
+        <div class="dummy-column-left-two"></div>
+      </div>
+
+      <div class="skill-box">
+        <div class="dummy-column-right"></div>
+        <div class="skill-grid">
+          <section class="item item-1 illustrator">
+            <h3>Illustrator</h3>
+            <p class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i></p>
+            <p class="skill-text">名刺、チラシ、<br>ロゴマーク等の制作</p>
+          </section>
+          <section class="item item-2 photoshop">
+            <h3>Photoshop</h3>
+            <p class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i></p>
+            <p class="skill-text">画像の加工や修正、<br>チラシ、UI等の制作</p>
+          </section>
+          <section class="item item-3 dreamweaver">
+            <h3>DreamWeaver</h3>
+            <p class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i></p>
+            <p class="skill-text">基本操作、WEBサイト構築</p>
+          </section>
+          <section class="item item-4 html-css">
+            <h3>HTML&amp;CSS</h3>
+            <p class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                class="fas fa-star"></i><i class="far fa-star"></i></p>
+            <p class="skill-text">WEBサイトを構築・<br>レイアウトする基本的なコーディング</p>
+          </section>
+          <section class="item item-5 JavaScript">
+            <h3>JavaScript</h3>
+            <p class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i></p>
+            <p class="skill-text">jQueryを使用した<br>プラグイン等の操作</p>
+          </section>
+          <section class="item item-6 Chinese">
+            <h3>Illustration</h3>
+            <p class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></p>
+            <p class="skill-text">ビジネス未満、<br>趣味以上</p>
+          </section>
+        </div><!-- end .skill-grid -->
+        <div class="dummy-column-left-one"></div>
+      </div>
+    </section><!-- end .section col-3 -->
+    <section class="section col-4 anchor" id="contact">
+      <div class="title-flexbox">
+        <h2>CONTACT</h2>
+        <div class="dummy-column-left-three"></div>
+      </div>
+      <!-- <div class="contact-block"></div> -->
+      <div class="contact-box">
+        <div class="dummy-column-right-two"></div>
+        <div class="contact-grid">
+          <div class="item-1 item">
+            <a href="https://ja-jp.facebook.com/FacebookJapan/" target="blank" title="FaceBook">FaceBook</a>
+          </div>
+          <div class="item-2 item">
+            <a href="https://twitter.com/TwitterJP?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+              target="blank" title="Twitter">Twitter</a>
+          </div>
+          <div class="item-3 item">
+            <a href="https://www.google.com/intl/ja_jp/forms/about/" target="blank" title="Instagram">Instagram</a>
+          </div>
+          <div class="item-4 item">
+            <a href="https://www.youtube.com/" target="blank" title="YouTube">YouTube</a>
+          </div>
+          <div class="item-5 item">
+            <a
+              href="mail:dummy@dummydummy.com">&#100;&#117;&#109;&#109;&#121;&#64;&#100;&#117;&#109;&#109;&#121;&#100;&#117;&#109;&#109;&#121;&#46;&#99;&#111;&#109;</a>
+          </div>
+          <div class="item-6 item">
+            <a href="tel:080-1234-5678">080-1234-5678</a>
+          </div>
+        </div><!-- end .contact-grid -->
+        <div class="dummy-column-left-four"></div>
+      </div><!-- end .contact-box -->
+    </section><!-- end .section col-4 -->
+  </main>
+</body>
+<footer id="footer">
+  <div class="footer-box">
+    <div class="dummy-column-right-two"></div>
+    <div class="footer-item-1"> <small>&copy;&nbsp;2022&nbsp;portfolio&nbsp;Takuro&nbsp;Mochizuki</small></div>
+    <div class="footer-item-2">
+      <p class="topback"><a href="#">↑</a></p>
+    </div>
+  </div><!-- footer-flex -->
+</footer>
+<!--YouTube background Video-->
+<div id="youtube-wrap">
+  <div class="youtube" data-property="{
+videoURL: 'https://youtu.be/14XxolEJloE',
+containment: '.video-box',
+autoPlay: true,
+loop: 1,
+mute: true,
+startAt: 0,
+opacity: 1,
+showControls: false,
+showYTLogo: false
+}">
+  </div>
+</div>
+<!--End YouTube background Video-->
+</div><!-- end #wrapper -->
+</html>
